@@ -7,3 +7,5 @@
    ```
 
 3. Create a new release from the tag, such as https://github.com/kampersanda/elinor/releases/tag/v0.2.0.
+
+Then, the new crate will be published through GitHub Actions, such as https://github.com/kampersanda/elinor/actions/runs/10978405930/job/30481540115.
